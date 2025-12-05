@@ -14,10 +14,6 @@ A decentralized prediction market platform built on Solana blockchain, inspired 
 
 If you wanna build prediction market project like this, plz contact here: [Telegram](https://t.me/Rust0x_726) 
 
-## Relation project
-
-- [Frontedn & Backend](https://github.com/0xRustPro/prediction-market-fe-be-solana)
-
 ## Architecture
 
 The project is built using:
